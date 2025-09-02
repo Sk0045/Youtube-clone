@@ -1,0 +1,8 @@
+const API_KEY = 'AIzaSyDAopNkj9_vzm0eCbL323GXNCXsNvCRMmQ';
+export default API_KEY
+export const valueConverter = (num) => {
+    if (!num) return "0";
+    if (num >= 1000000) return (num / 1000000).toFixed(1) + "M";
+    if (num >= 1000) return (num / 1000).toFixed(1) + "K";
+    return num;
+  };
